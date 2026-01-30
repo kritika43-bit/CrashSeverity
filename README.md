@@ -1,17 +1,4 @@
-# 🚦 UK Road Safety Accident Analysis
-
-## MLT Micro Project
-
-**SIDDAGANGA INSTITUTE OF TECHNOLOGY**  
-Department of Computer Science and Engineering
-
----
-
-## 📋 Project Information
-
-**Submitted by:**
-- Kritika - 1SI23CI065
-- Roshini C - 1SI23CI064
+# 🚦CrashSeverity - Accident Severity Predictor
 
 **Dataset:** UK Road Safety Accident Dataset from Kaggle
 **Source:** https://www.kaggle.com/code/devansodariya/uk-road-safety-accident-analysis/input
@@ -60,20 +47,6 @@ Department of Computer Science and Engineering
 - **Scikit-learn** - Machine learning algorithms
 - **Statsmodels** - Time series analysis
 - **XGBoost** - Advanced gradient boosting (optional)
-
----
-
-## 📁 Project Structure
-
-```
-uk_road_safety_analysis/
-│
-├── uk_road_safety_analysis.ipynb      # Main UK analysis notebook
-├── requirements.txt                   # Python dependencies
-├── UK_Accident.csv                   # UK Road Safety Dataset
-├── README.md                        # Project documentation
-└── MICRO_TO BUILD.docx              # Project specifications
-```
 
 ---
 
@@ -281,21 +254,10 @@ This project serves as a comprehensive template for traffic safety analysis. Ext
 
 ## 📄 License
 
-This project is developed for educational purposes as part of the MLT Micro Project curriculum.
-
----
-
-## 📞 Contact
-
-For questions or clarifications about this analysis:
-
-- Kritika - 1SI23CI065
-- Roshini C - 1SI23CI064
-- Siddaganga Institute of Technology
-- Department of Computer Science and Engineering
-
+This project is developed for educational purposes.
 ---
 
 **🎉 Thank you for exploring our Traffic Accident Area Analysis project!**
 
 This comprehensive analysis demonstrates the power of data science in addressing real-world transportation safety challenges and provides actionable insights for improving road safety infrastructure and policies.
+
